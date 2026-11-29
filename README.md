@@ -126,11 +126,11 @@ Sou coordenador de TI no cooperativismo financeiro e atuo com infraestrutura, se
 <summary>Recent public GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#14](https://github.com/emanuelmaraujo/skills/pull/14) in [emanuelmaraujo/skills](https://github.com/emanuelmaraujo/skills)
-2. 💪 Opened PR [#14](https://github.com/emanuelmaraujo/skills/pull/14) in [emanuelmaraujo/skills](https://github.com/emanuelmaraujo/skills)
-3. 🎉 Merged PR [#14](https://github.com/emanuelmaraujo/portifolio/pull/14) in [emanuelmaraujo/portifolio](https://github.com/emanuelmaraujo/portifolio)
-4. 💪 Opened PR [#14](https://github.com/emanuelmaraujo/portifolio/pull/14) in [emanuelmaraujo/portifolio](https://github.com/emanuelmaraujo/portifolio)
-5. 🎉 Merged PR [#13](https://github.com/emanuelmaraujo/skills/pull/13) in [emanuelmaraujo/skills](https://github.com/emanuelmaraujo/skills)
+1. 🎉 Merged PR [#15](https://github.com/emanuelmaraujo/portifolio/pull/15) in [emanuelmaraujo/portifolio](https://github.com/emanuelmaraujo/portifolio)
+2. 💪 Opened PR [#19](https://github.com/emanuelmaraujo/skills/pull/19) in [emanuelmaraujo/skills](https://github.com/emanuelmaraujo/skills)
+3. 🎉 Merged PR [#18](https://github.com/emanuelmaraujo/skills/pull/18) in [emanuelmaraujo/skills](https://github.com/emanuelmaraujo/skills)
+4. 💪 Opened PR [#18](https://github.com/emanuelmaraujo/skills/pull/18) in [emanuelmaraujo/skills](https://github.com/emanuelmaraujo/skills)
+5. 🎉 Merged PR [#17](https://github.com/emanuelmaraujo/portifolio/pull/17) in [emanuelmaraujo/portifolio](https://github.com/emanuelmaraujo/portifolio)
 <!--END_SECTION:activity-->
 
 </details>
